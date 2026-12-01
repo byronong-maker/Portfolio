@@ -2168,7 +2168,7 @@ ul {
 
 .contact-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
     gap: 25px;
 }
 
@@ -2223,6 +2223,10 @@ ul {
 
 .contact-icon.linkedin {
     background: linear-gradient(135deg, #0A66C2, #004182);
+}
+
+.contact-icon.github {
+    background: #24292f;
 }
 
 .contact-card:hover .contact-icon {
