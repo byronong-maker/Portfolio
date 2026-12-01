@@ -2932,3 +2932,14 @@ a.compact-card:hover { border-color: var(--primary-color); transform: translateY
     .project-featured { grid-template-columns: 1fr; }
     .featured-info { padding: 22px 20px; }
 }
+
+/* Second featured card: mirrored layout + violet accent so the two read as a pair */
+.project-featured.reverse { grid-template-columns: 1fr 1.3fr; border-color: #5b3fa8; box-shadow: 0 18px 40px rgba(0,0,0,.35), 0 0 0 1px rgba(139,92,246,.18); }
+.project-featured.reverse .featured-image { order: 2; }
+.project-featured.reverse .featured-info { order: 1; }
+.project-featured.reverse .featured-points li::marker { color: #a78bfa; }
+.featured-badge.violet { color: #c4b5fd; background: rgba(139,92,246,.12); border-color: rgba(139,92,246,.4); }
+@media (max-width: 900px) {
+    .project-featured.reverse { grid-template-columns: 1fr; }
+    .project-featured.reverse .featured-image { order: 0; }
+}
