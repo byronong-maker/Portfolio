@@ -66,9 +66,9 @@
             <ul class="nav-links" style="display: flex; gap: 30px; list-style: none; margin: 0; padding: 0;">
                 <li><a href="#about">About</a></li>
                 <li><a href="#video-resume">Video Resume</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#references">References</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -241,7 +241,312 @@
         </div>
     </section>
 
-    <section id="experience" class="section bg-light">
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-category">
+                <h3 class="category-title"><span class="category-icon">⚙️</span> AI Automation</h3>
+                <p class="category-intro">Systems that connect AI to the tools a business already uses, so work that used to take hours runs on its own.</p>
+                <div class="project-featured">
+                    <a class="featured-image" href="https://github.com/byronong-maker/client-onboarding-automation" target="_blank" rel="noopener">
+                        <img src="assets/work-onboarding-flow.png" alt="Flow diagram: a Google Form triggers Apps Script, which sets up Slack, Google Drive, ClickUp, an AI strategy PDF, a Lovable mockup and a tracker row" loading="lazy">
+                    </a>
+                    <div class="featured-info">
+                        <span class="featured-badge">Featured &middot; Open source</span>
+                        <h3>Client Onboarding Automation</h3>
+                        <p>One intake form submission sets up the whole client: a private Slack channel, a Drive folder from a template, a ClickUp delivery plan with due dates and a welcome email. It then writes an AI strategy PDF from the client's own answers and builds a one-click website mockup link in Lovable.</p>
+                        <ul class="featured-points">
+                            <li>Built in Google Apps Script, with no Zapier or Make and no recurring fees</li>
+                            <li>Each step fails safely and is logged, so one outage never stops the rest</li>
+                            <li>AI output rendered into a properly formatted PDF: headings, tables, continuous numbering</li>
+                            <li>Production version runs for a US marketing agency (NDA); the demo build is public</li>
+                        </ul>
+                        <div class="project-tags"><span>Google Apps Script</span><span>Claude / Gemini API</span><span>Slack API</span><span>ClickUp API</span><span>Lovable</span></div>
+                        <div class="project-links"><a href="https://github.com/byronong-maker/client-onboarding-automation" target="_blank" rel="noopener" class="project-link">View code on GitHub &rarr;</a></div>
+                    </div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image"><img src="assets/kpi-automation.png" alt="Klaviyo x Claude KPI Automation - Make.com scenario" loading="lazy"></div>
+                        <div class="project-info">
+                            <h3>Klaviyo &times; Claude KPI Automation</h3>
+                            <p>Automated bi-weekly KPI reporting pipeline built in Make.com: pulls campaign and flow metrics from Klaviyo, generates an AI written summary with Claude, and posts a formatted report to Slack. Runs unattended on a custom schedule across multiple brands.</p>
+                            <div class="project-tags"><span>Make.com</span><span>Claude</span><span>Klaviyo</span><span>Slack</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image tile tile-violet"><span class="tile-icon" aria-hidden="true">🧩</span><span class="tile-label">Agent Skills</span></div>
+                        <div class="project-info">
+                            <h3>Claude Agent Skills Library</h3>
+                            <p>Reusable Claude <strong>SKILL.md</strong> packages that turn repeat work into one-command workflows: landing page builds, SOP writing, quiz funnels, Hebrew advertorial copy and Shopify page deploys. Built in Anthropic's Skills format with references and assets that load on demand.</p>
+                            <div class="project-tags"><span>Claude Code</span><span>SKILL.md</span><span>Prompt Engineering</span></div>
+                            <div class="project-links"><a href="#contact" class="project-link">Request a walkthrough &rarr;</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-category">
+                <h3 class="category-title"><span class="category-icon">🤖</span> AI Engineering <span class="nda">(client work under NDA)</span></h3>
+                <p class="category-intro">Built for clients under non-disclosure agreements, so code and screenshots can't be shared. Happy to walk through scope, architecture and my role in an interview.</p>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image tile tile-blue"><span class="tile-icon" aria-hidden="true">📄</span><span class="tile-label">Document AI</span></div>
+                        <div class="project-info">
+                            <h3>AI Document Processing Platform <span class="nda">(NDA)</span></h3>
+                            <p>Contributed to a multi-service platform that reads tax documents with AI, routes them for e-signature and files them to Google Drive. Replaced polling with webhook triggers, fixed six high-severity bugs (stuck tasks, webhook idempotency, atomic updates) and added automated email notifications.</p>
+                            <div class="project-tags"><span>Node.js</span><span>Webhooks</span><span>AI Extraction</span><span>Railway</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image tile tile-indigo"><span class="tile-icon" aria-hidden="true">🧱</span><span class="tile-label">Full Stack</span></div>
+                        <div class="project-info">
+                            <h3>AI-Powered Full Stack Systems <span class="nda">(NDA)</span></h3>
+                            <p>Full stack applications built with Claude Code as the primary development environment: dashboards, data processing pipelines and automated reporting tools for international clients.</p>
+                            <div class="project-tags"><span>Claude Code</span><span>Full Stack</span><span>Dashboards</span><span>Data Pipelines</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image tile tile-green"><span class="tile-icon" aria-hidden="true">📈</span><span class="tile-label">Market Data</span></div>
+                        <div class="project-info">
+                            <h3>Stock Bot App <span class="nda">(NDA)</span></h3>
+                            <p>AI-powered application that monitors and analyzes stock market trends. Automates data collection and surfaces real-time insights to support trading decisions.</p>
+                            <div class="project-tags"><span>AI</span><span>Finance</span><span>Automation</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image tile tile-cyan"><span class="tile-icon" aria-hidden="true">🛡️</span><span class="tile-label">Verification</span></div>
+                        <div class="project-info">
+                            <h3>BlueCheck Chrome Extension <span class="nda">(NDA)</span></h3>
+                            <p>Browser extension that streamlines online verification workflows by validating identities and content, helping users establish trust faster.</p>
+                            <div class="project-tags"><span>Chrome Extension</span><span>Verification</span><span>Workflow Automation</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image tile tile-amber"><span class="tile-icon" aria-hidden="true">🗂️</span><span class="tile-label">Data Pipeline</span></div>
+                        <div class="project-info">
+                            <h3>Data Scraping and Categorization <span class="nda">(NDA)</span></h3>
+                            <p>Automated system for extracting, cleaning and organizing large datasets into structured, searchable records.</p>
+                            <div class="project-tags"><span>Web Scraping</span><span>Automation</span><span>Data Processing</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-category">
+                <h3 class="category-title"><span class="category-icon">🛍️</span> Shopify Landing Pages</h3>
+                <p style="color: var(--text-light); margin-bottom: 24px; font-size: 0.95rem;">High-converting landing pages built using Claude Code, converted to Liquid, and migrated to Shopify for D2C e-commerce clients.</p>
+                <div class="projects-grid">
+                    <div class="project-card" style="cursor: pointer;" onclick="window.open('pages/komforo/index.html', '_blank')">
+                        <div class="project-image">
+                            <img src="assets/work-komforo.jpg" alt="KOMFORO landing page built by Byron Ong" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3>KOMFORO</h3>
+                            <p>High-converting product landing page for a cycling comfort brand. Built with Claude Code, migrated to Shopify Liquid.</p>
+                            <div class="project-tags">
+                                <span>Claude Code</span>
+                                <span>Shopify</span>
+                                <span>Liquid</span>
+                                <span>D2C</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="pages/komforo/index.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" style="cursor: pointer;" onclick="window.open('pages/oceanwash/index.html', '_blank')">
+                        <div class="project-image">
+                            <img src="assets/work-oceanwash.jpg" alt="OceanWash landing page built by Byron Ong" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3>OceanWash</h3>
+                            <p>E-commerce landing page for a premium eco-friendly laundry brand. Designed for conversions and migrated to Shopify.</p>
+                            <div class="project-tags">
+                                <span>Claude Code</span>
+                                <span>Shopify</span>
+                                <span>Liquid</span>
+                                <span>E-commerce</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="pages/oceanwash/index.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" style="cursor: pointer;" onclick="window.open('pages/transportschutz/index.html', '_blank')">
+                        <div class="project-image">
+                            <img src="assets/work-transportschutz.jpg" alt="Transportschutz landing page built by Byron Ong" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3>Transportschutz</h3>
+                            <p>E-bike transport protection landing page for a German D2C brand. Built with Claude Code and migrated to Shopify.</p>
+                            <div class="project-tags">
+                                <span>Claude Code</span>
+                                <span>Shopify</span>
+                                <span>Liquid</span>
+                                <span>E-commerce</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="pages/transportschutz/index.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-category">
+                <h3 class="category-title"><span class="category-icon">📰</span> Hebrew RTL Landing Pages</h3>
+                <p style="color: var(--text-light); margin-bottom: 24px; font-size: 0.95rem;">Editorial-style listicles and advertorials for Israeli-market DTC brands, built for VcomMedia. Written and laid out entirely in Hebrew right-to-left, each with its own magazine identity, a pain-point narrative, and store-accurate pricing verified against live checkout.</p>
+                <div class="projects-grid">
+                    <div class="project-card" style="cursor: pointer;" onclick="window.open('https://byronong-maker.github.io/lp-reviews/astaxanthin-listicle.html', '_blank')">
+                        <div class="project-image">
+                            <img src="assets/work-vcom-astaxanthin.jpg" alt="Hebrew RTL listicle landing page for an astaxanthin supplement, built by Byron Ong" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3>Astaxanthin Listicle</h3>
+                            <p>Ten-reason editorial listicle for an antioxidant supplement, structured around a mechanism-first argument with charted evidence and a verified claims pass.</p>
+                            <div class="project-tags">
+                                <span>Hebrew RTL</span>
+                                <span>Listicle</span>
+                                <span>Supplements</span>
+                                <span>CRO</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://byronong-maker.github.io/lp-reviews/astaxanthin-listicle.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" style="cursor: pointer;" onclick="window.open('https://byronong-maker.github.io/lp-reviews/elovate-pureflow-advertorial.html', '_blank')">
+                        <div class="project-image">
+                            <img src="assets/work-vcom-pureflow.jpg" alt="Hebrew RTL advertorial landing page for a digestive wellness brand, built by Byron Ong" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3>PureFlow Advertorial</h3>
+                            <p>First-person advertorial in the personal-column format, opening on the misdiagnosis that reframes the problem before the product is ever mentioned.</p>
+                            <div class="project-tags">
+                                <span>Hebrew RTL</span>
+                                <span>Advertorial</span>
+                                <span>Wellness</span>
+                                <span>Direct Response</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://byronong-maker.github.io/lp-reviews/elovate-pureflow-advertorial.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" style="cursor: pointer;" onclick="window.open('https://byronong-maker.github.io/lp-reviews/wetwise-sleepnest-listicle.html', '_blank')">
+                        <div class="project-image">
+                            <img src="assets/work-vcom-sleepnest.jpg" alt="Hebrew RTL listicle landing page for a children's posture pillow, built by Byron Ong" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3>SleepNest Listicle</h3>
+                            <p>Parenting-magazine listicle for a children's sleep product, with a sticky offer bar carrying the bundle tiers, returns window and shipping terms.</p>
+                            <div class="project-tags">
+                                <span>Hebrew RTL</span>
+                                <span>Listicle</span>
+                                <span>Kids</span>
+                                <span>Bundle Pricing</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://byronong-maker.github.io/lp-reviews/wetwise-sleepnest-listicle.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-category">
+                <h3 class="category-title"><span class="category-icon">🏁</span> Web Design &amp; Interactive</h3>
+                <p style="color: var(--text-light); margin-bottom: 24px; font-size: 0.95rem;">Hand-built responsive sites with no framework and no page builder. Single-file HTML and CSS, custom illustration and animation, tuned for phones first because that is where the link actually gets opened.</p>
+                <!-- Capped column width: auto-fit would stretch a lone card across the
+                     full row, which crops its cover image to a letterbox slit. -->
+                <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 380px));">
+                    <div class="project-card" style="cursor: pointer;" onclick="window.open('pages/henry-invitation/index.html', '_blank')">
+                        <div class="project-image">
+                            <img src="assets/work-henry-invitation.jpg" alt="Racing-themed christening and first birthday invitation site built by Byron Ong" loading="lazy">
+                        </div>
+                        <div class="project-info">
+                            <h3>Henry&rsquo;s First Lap</h3>
+                            <p>A racing-themed invitation site for the first birthday and christening of my youngest child. Starting-lights intro, live countdown, CSS-drawn track and car, route map and photo gallery, all in a single hand-written HTML file.</p>
+                            <div class="project-tags">
+                                <span>HTML/CSS</span>
+                                <span>Vanilla JS</span>
+                                <span>Mobile-First</span>
+                                <span>Animation</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="pages/henry-invitation/index.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-category">
+                <h3 class="category-title"><span class="category-icon">🎨</span> Creative &amp; Content</h3>
+                <p class="category-intro">Earlier work in video, design and marketing. It's why my automations ship with clear SOPs, clean visuals and copy that sounds human.</p>
+                <div class="compact-grid">
+                    <a class="compact-card" href="https://drive.google.com/drive/folders/11C47McVQAEuUkMi5OfCjXjkbtcr7ZgGo" target="_blank" rel="noopener">
+                        <h4>Beat Graphics</h4>
+                        <p>Custom thumbnails for Beat Stars, pillar content and YouTube, designed for click-through.</p>
+                        <div class="compact-tags"><span>Thumbnails</span><span>YouTube</span></div>
+                        <span class="project-link">View gallery &rarr;</span>
+                    </a>
+                    <a class="compact-card" href="https://drive.google.com/drive/folders/1airKRv-W3b5vf3dz3A9WQCNz2C8B67cR" target="_blank" rel="noopener">
+                        <h4>Elevate with AI</h4>
+                        <p>AI-powered video edits for visual storytelling.</p>
+                        <div class="compact-tags"><span>AI Video</span><span>Editing</span></div>
+                        <span class="project-link">View videos &rarr;</span>
+                    </a>
+                    <a class="compact-card" href="https://drive.google.com/drive/folders/1P43NOiqwPz1CM2vILSBStid6Vp96YXi4" target="_blank" rel="noopener">
+                        <h4>Kiwi Medical Surplus</h4>
+                        <p>AI graphics and video edits for a medical supplies company.</p>
+                        <div class="compact-tags"><span>AI Graphics</span><span>AI Video</span></div>
+                        <span class="project-link">View project &rarr;</span>
+                    </a>
+                    <a class="compact-card" href="https://drive.google.com/drive/folders/1Y_6om1yF4-OCV2Exv43O7snlTY_LXy7q" target="_blank" rel="noopener">
+                        <h4>Zenworx AI Videos</h4>
+                        <p>AI-generated video content using AI video production tools.</p>
+                        <div class="compact-tags"><span>AI Video</span><span>Editing</span></div>
+                        <span class="project-link">View videos &rarr;</span>
+                    </a>
+                    <a class="compact-card" href="https://drive.google.com/drive/folders/1HslQq6mKCsh3fSsCJDlu6p2RwGeUF408" target="_blank" rel="noopener">
+                        <h4>Kiwi, Timmy &amp; Zenworx Social</h4>
+                        <p>AI-generated social media images and graphics for multiple brands.</p>
+                        <div class="compact-tags"><span>Social Media</span><span>Branding</span></div>
+                        <span class="project-link">View gallery &rarr;</span>
+                    </a>
+                    <a class="compact-card" href="https://drive.google.com/drive/folders/1b_zKYKYuMY6-wdo4a4H4m4JqYGslkSNS" target="_blank" rel="noopener">
+                        <h4>Timmy AI Images</h4>
+                        <p>AI-generated images and graphics for brand marketing.</p>
+                        <div class="compact-tags"><span>AI Images</span><span>Branding</span></div>
+                        <span class="project-link">View gallery &rarr;</span>
+                    </a>
+                    <a class="compact-card" href="https://drive.google.com/drive/folders/10p4Plm5QJUJJL8y8nOxihQ5VlUkmpqof" target="_blank" rel="noopener">
+                        <h4>Zenworx</h4>
+                        <p>Images, graphics and videos for a complete brand content set.</p>
+                        <div class="compact-tags"><span>Graphics</span><span>Video</span></div>
+                        <span class="project-link">View project &rarr;</span>
+                    </a>
+                    <a class="compact-card" href="https://drive.google.com/drive/folders/14G8T3qEc4B-FGxYbUnGB5u8BgiGm4P-H" target="_blank" rel="noopener">
+                        <h4>Zapheads Vector Illustrations</h4>
+                        <p>Character vector illustrations in Adobe Illustrator for branding and marketing.</p>
+                        <div class="compact-tags"><span>Illustrator</span><span>Vector Art</span></div>
+                        <span class="project-link">View gallery &rarr;</span>
+                    </a>
+                    <div class="compact-card">
+                        <h4>Home Life Academy</h4>
+                        <p>Marketing funnels, email campaigns and digital assets for an education platform.</p>
+                        <div class="compact-tags"><span>Email Marketing</span><span>Funnels</span></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="experience" class="section">
         <div class="container">
             <h2 class="section-title">Experience</h2>
             
@@ -339,42 +644,27 @@
                         <div class="experience-header">
                             <div class="experience-icon gradient-ai">🤖</div>
                             <div class="experience-title">
-                                <h3>Artificial Intelligence Engineer | Vibe Coder</h3>
+                                <h3>AI-Assisted Developer | Vibe Coder</h3>
                                 <p class="company">Pinnacle Minds via Elden Dev</p>
                             </div>
                             <span class="experience-date">Oct 2025 - Mar 2026</span>
                         </div>
-                        <p class="experience-desc">Actively involved in Vibe Coding, leveraging AI tools to rapidly prototype, build, and refine software features based on real-time requirements and creative flow. Utilized ChatGPT and AI-assisted coding tools to generate, debug, and optimize frontend and backend code.</p>
+                        <p class="experience-desc">Built and shipped client software with Claude Code and other AI coding tools: Python and FastAPI backends, data pipelines, internal dashboards, and contributions to a multi-service AI document platform. Reviewed and tested every piece of AI-generated code before it shipped.</p>
                         <div class="experience-tags">
-                            <span>Vibe Coding</span>
-                            <span>AI Development</span>
-                            <span>ChatGPT</span>
                             <span>Claude Code</span>
-                            <span>Frontend</span>
-                            <span>Backend</span>
-                            <span>Remote</span>
+                            <span>Python / FastAPI</span>
+                            <span>PostgreSQL</span>
+                            <span>Node.js</span>
+                            <span>Webhooks</span>
+                            <span>Data Pipelines</span>
                         </div>
                         <div class="experience-details">
-                            <h4>Key Responsibilities:</h4>
                             <ul>
-                                <li>Utilized AI tools to rapidly prototype, build, and refine software features</li>
-                                <li>Collaborated with the Elden Dev team to translate ideas, prompts, and functional requirements into working applications</li>
-                                <li>Built and improved internal tools, dashboards, and automation workflows</li>
-                                <li>Reviewed AI-generated code to ensure functionality and clean implementations</li>
-                                <li>Adapted quickly to changing project needs in a remote, AI-driven environment</li>
-                            </ul>
-                            <h4>Key Achievements:</h4>
-                            <ul>
-                                <li>Reduced development time by 40% using vibe coding methodologies</li>
-                                <li>Built and deployed web applications using AI-assisted development workflows</li>
-                                <li>Integrated ChatGPT API for intelligent features and automation</li>
-                                <li>Collaborated with cross-functional teams to deliver scalable solutions</li>
-                            </ul>
-                            <h4>Projects:</h4>
-                            <ul>
-                                <li><strong>Stock Bot App</strong> - AI-powered application designed to monitor and analyze stock market trends. Automates data collection, provides real-time insights, and supports smarter decision-making for traders and investors.</li>
-                                <li><strong>BlueCheck Chrome Extension</strong> - Browser extension built to streamline online verification workflows. Enhances security by validating identities and content, helping users establish trust and efficiency in digital interactions.</li>
-                                <li><strong>Data Scraping and Categorization</strong> - Automated system for extracting, cleaning, and organizing large datasets. Improves information processing and content management by turning raw data into structured, actionable insights.</li>
+                                <li>Built Python and FastAPI backends on PostgreSQL with Redis-backed workers, JWT auth, rate limiting, retries, structured logging, CI and automated tests (NDA)</li>
+                                <li>On an AI tax-document platform: replaced polling with webhook triggers, fixed six high-severity bugs (stuck tasks, webhook idempotency, atomic updates) and added automated email notifications</li>
+                                <li>Built pipelines that collect public records from government websites into Postgres, with deduplication and monitoring</li>
+                                <li>Caught a silent page limit in an AI-written scraper by reconciling totals against the source, and now verify completeness before calling any run done</li>
+                                <li>Client projects (NDA): Stock Bot App, BlueCheck Chrome Extension, Data Scraping and Categorization</li>
                             </ul>
                         </div>
                         <span class="expand-hint">Click to expand</span>
@@ -530,7 +820,7 @@
         </div>
     </section>
 
-    <section id="skills" class="section">
+    <section id="skills" class="section bg-light">
         <div class="container">
             <h2 class="section-title">Skills</h2>
             <p class="section-subtitle">What I'm hired for, and the wider toolkit behind it</p>
@@ -622,472 +912,6 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section id="projects" class="section bg-light">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">🛍️</span> Shopify Landing Pages</h3>
-                <p style="color: var(--text-light); margin-bottom: 24px; font-size: 0.95rem;">High-converting landing pages built using Claude Code, converted to Liquid, and migrated to Shopify for D2C e-commerce clients.</p>
-                <div class="projects-grid">
-                    <div class="project-card" style="cursor: pointer;" onclick="window.open('pages/komforo/index.html', '_blank')">
-                        <div class="project-image">
-                            <img src="assets/work-komforo.jpg" alt="KOMFORO landing page built by Byron Ong" loading="lazy">
-                        </div>
-                        <div class="project-info">
-                            <h3>KOMFORO</h3>
-                            <p>High-converting product landing page for a cycling comfort brand. Built with Claude Code, migrated to Shopify Liquid.</p>
-                            <div class="project-tags">
-                                <span>Claude Code</span>
-                                <span>Shopify</span>
-                                <span>Liquid</span>
-                                <span>D2C</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="pages/komforo/index.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card" style="cursor: pointer;" onclick="window.open('pages/oceanwash/index.html', '_blank')">
-                        <div class="project-image">
-                            <img src="assets/work-oceanwash.jpg" alt="OceanWash landing page built by Byron Ong" loading="lazy">
-                        </div>
-                        <div class="project-info">
-                            <h3>OceanWash</h3>
-                            <p>E-commerce landing page for a premium eco-friendly laundry brand. Designed for conversions and migrated to Shopify.</p>
-                            <div class="project-tags">
-                                <span>Claude Code</span>
-                                <span>Shopify</span>
-                                <span>Liquid</span>
-                                <span>E-commerce</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="pages/oceanwash/index.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card" style="cursor: pointer;" onclick="window.open('pages/transportschutz/index.html', '_blank')">
-                        <div class="project-image">
-                            <img src="assets/work-transportschutz.jpg" alt="Transportschutz landing page built by Byron Ong" loading="lazy">
-                        </div>
-                        <div class="project-info">
-                            <h3>Transportschutz</h3>
-                            <p>E-bike transport protection landing page for a German D2C brand. Built with Claude Code and migrated to Shopify.</p>
-                            <div class="project-tags">
-                                <span>Claude Code</span>
-                                <span>Shopify</span>
-                                <span>Liquid</span>
-                                <span>E-commerce</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="pages/transportschutz/index.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">📰</span> Hebrew RTL Landing Pages</h3>
-                <p style="color: var(--text-light); margin-bottom: 24px; font-size: 0.95rem;">Editorial-style listicles and advertorials for Israeli-market DTC brands, built for VcomMedia. Written and laid out entirely in Hebrew right-to-left, each with its own magazine identity, a pain-point narrative, and store-accurate pricing verified against live checkout.</p>
-                <div class="projects-grid">
-                    <div class="project-card" style="cursor: pointer;" onclick="window.open('https://byronong-maker.github.io/lp-reviews/astaxanthin-listicle.html', '_blank')">
-                        <div class="project-image">
-                            <img src="assets/work-vcom-astaxanthin.jpg" alt="Hebrew RTL listicle landing page for an astaxanthin supplement, built by Byron Ong" loading="lazy">
-                        </div>
-                        <div class="project-info">
-                            <h3>Astaxanthin Listicle</h3>
-                            <p>Ten-reason editorial listicle for an antioxidant supplement, structured around a mechanism-first argument with charted evidence and a verified claims pass.</p>
-                            <div class="project-tags">
-                                <span>Hebrew RTL</span>
-                                <span>Listicle</span>
-                                <span>Supplements</span>
-                                <span>CRO</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://byronong-maker.github.io/lp-reviews/astaxanthin-listicle.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card" style="cursor: pointer;" onclick="window.open('https://byronong-maker.github.io/lp-reviews/elovate-pureflow-advertorial.html', '_blank')">
-                        <div class="project-image">
-                            <img src="assets/work-vcom-pureflow.jpg" alt="Hebrew RTL advertorial landing page for a digestive wellness brand, built by Byron Ong" loading="lazy">
-                        </div>
-                        <div class="project-info">
-                            <h3>PureFlow Advertorial</h3>
-                            <p>First-person advertorial in the personal-column format, opening on the misdiagnosis that reframes the problem before the product is ever mentioned.</p>
-                            <div class="project-tags">
-                                <span>Hebrew RTL</span>
-                                <span>Advertorial</span>
-                                <span>Wellness</span>
-                                <span>Direct Response</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://byronong-maker.github.io/lp-reviews/elovate-pureflow-advertorial.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card" style="cursor: pointer;" onclick="window.open('https://byronong-maker.github.io/lp-reviews/wetwise-sleepnest-listicle.html', '_blank')">
-                        <div class="project-image">
-                            <img src="assets/work-vcom-sleepnest.jpg" alt="Hebrew RTL listicle landing page for a children's posture pillow, built by Byron Ong" loading="lazy">
-                        </div>
-                        <div class="project-info">
-                            <h3>SleepNest Listicle</h3>
-                            <p>Parenting-magazine listicle for a children's sleep product, with a sticky offer bar carrying the bundle tiers, returns window and shipping terms.</p>
-                            <div class="project-tags">
-                                <span>Hebrew RTL</span>
-                                <span>Listicle</span>
-                                <span>Kids</span>
-                                <span>Bundle Pricing</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://byronong-maker.github.io/lp-reviews/wetwise-sleepnest-listicle.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">🏁</span> Web Design &amp; Interactive</h3>
-                <p style="color: var(--text-light); margin-bottom: 24px; font-size: 0.95rem;">Hand-built responsive sites with no framework and no page builder. Single-file HTML and CSS, custom illustration and animation, tuned for phones first because that is where the link actually gets opened.</p>
-                <!-- Capped column width: auto-fit would stretch a lone card across the
-                     full row, which crops its cover image to a letterbox slit. -->
-                <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 380px));">
-                    <div class="project-card" style="cursor: pointer;" onclick="window.open('pages/henry-invitation/index.html', '_blank')">
-                        <div class="project-image">
-                            <img src="assets/work-henry-invitation.jpg" alt="Racing-themed christening and first birthday invitation site built by Byron Ong" loading="lazy">
-                        </div>
-                        <div class="project-info">
-                            <h3>Henry&rsquo;s First Lap</h3>
-                            <p>A racing-themed invitation site for the first birthday and christening of my youngest child. Starting-lights intro, live countdown, CSS-drawn track and car, route map and photo gallery, all in a single hand-written HTML file.</p>
-                            <div class="project-tags">
-                                <span>HTML/CSS</span>
-                                <span>Vanilla JS</span>
-                                <span>Mobile-First</span>
-                                <span>Animation</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="pages/henry-invitation/index.html" target="_blank" rel="noopener" class="project-link">View Page →</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">🤖</span> AI Engineering Projects</h3>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=400&fit=crop" alt="Stock Bot App">
-                        </div>
-                        <div class="project-info">
-                            <h3>Stock Bot App</h3>
-                            <p>AI-powered application designed to monitor and analyze stock market trends. It automates data collection, provides real-time insights, and supports smarter decision-making for traders and investors.</p>
-                            <div class="project-tags">
-                                <span>AI</span>
-                                <span>Finance</span>
-                                <span>Automation</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=600&h=400&fit=crop" alt="BlueCheck Chrome Extension">
-                        </div>
-                        <div class="project-info">
-                            <h3>BlueCheck Chrome Extension</h3>
-                            <p>Browser extension built to streamline online verification workflows. It enhances security by validating identities and content, helping users establish trust and efficiency in digital interactions.</p>
-                            <div class="project-tags">
-                                <span>Chrome Extension</span>
-                                <span>Verification</span>
-                                <span>Workflow Automation</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Data Scraping and Categorization">
-                        </div>
-                        <div class="project-info">
-                            <h3>Data Scraping and Categorization</h3>
-                            <p>Automated system for extracting, cleaning, and organizing large datasets. It improves information processing and content management by turning raw data into structured, actionable insights.</p>
-                            <div class="project-tags">
-                                <span>Web Scraping</span>
-                                <span>Automation</span>
-                                <span>Data Processing</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">⚙️</span> AI Automation &amp; Agent Skills</h3>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop" alt="Claude Agent Skills Library">
-                        </div>
-                        <div class="project-info">
-                            <h3>Claude Agent Skills Library</h3>
-                            <p>A collection of reusable Claude <strong>SKILL.md</strong> files and prompt frameworks for automating content, SOPs, and workflows. Built in Anthropic's Skills format with bundled references and assets that load context on demand. Walkthrough available on request.</p>
-                            <div class="project-tags">
-                                <span>Claude Code</span>
-                                <span>SKILL.md</span>
-                                <span>Prompt Engineering</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="#contact" class="project-link">Request a walkthrough &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="AI-Powered Full Stack Systems">
-                        </div>
-                        <div class="project-info">
-                            <h3>AI-Powered Full Stack Systems <span style="font-weight:500;opacity:.7;">(NDA)</span></h3>
-                            <p>Built complete full stack applications using Claude Code as the primary development environment. Systems included dashboards, data processing pipelines, and automated reporting tools for international clients. Available to discuss scope and approach in interviews.</p>
-                            <div class="project-tags">
-                                <span>Claude Code</span>
-                                <span>Full Stack</span>
-                                <span>Dashboards</span>
-                                <span>Data Pipelines</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="assets/kpi-automation.png" alt="Klaviyo x Claude KPI Automation - Make.com scenario">
-                        </div>
-                        <div class="project-info">
-                            <h3>Klaviyo &times; Claude KPI Automation</h3>
-                            <p>Automated bi-weekly KPI reporting pipeline built in Make.com: pulls campaign and flow metrics from Klaviyo, generates an AI written summary with Claude, and posts a formatted report to Slack. Runs unattended on a custom schedule across multiple brands.</p>
-                            <div class="project-tags">
-                                <span>Make.com</span>
-                                <span>Claude</span>
-                                <span>Klaviyo</span>
-                                <span>Slack</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card" style="cursor: pointer;" onclick="window.open('https://github.com/byronong-maker/client-onboarding-automation', '_blank')">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop" alt="Client Onboarding Automation">
-                        </div>
-                        <div class="project-info">
-                            <h3>Client Onboarding Automation</h3>
-                            <p>End-to-end onboarding pipeline triggered by a client's intake form: auto-provisions a private Slack channel, shared Drive folder and ClickUp delivery plan, sends the welcome email, then generates an AI-written strategy PDF and a one-click website mockup straight from the client's own answers. Production version runs for a marketing agency (NDA); the public demo build is open source.</p>
-                            <div class="project-tags">
-                                <span>Google Apps Script</span>
-                                <span>Claude / Gemini API</span>
-                                <span>Slack API</span>
-                                <span>ClickUp API</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://github.com/byronong-maker/client-onboarding-automation" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=400&fit=crop" alt="AI Document Processing Platform">
-                        </div>
-                        <div class="project-info">
-                            <h3>AI Document Processing Platform <span style="font-weight:500;opacity:.7;">(NDA)</span></h3>
-                            <p>Contributed to a multi-service platform that reads tax documents with AI, routes them for e-signature and files them to Google Drive. Replaced polling with webhook triggers for signing, portal completion and extraction, fixed six high-severity bugs (stuck tasks, webhook idempotency, atomic updates), and added automated email notifications.</p>
-                            <div class="project-tags">
-                                <span>Node.js</span>
-                                <span>Webhooks</span>
-                                <span>AI Extraction</span>
-                                <span>Railway</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">🎬</span> Thumbnail Design</h3>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=400&fit=crop" alt="Beat Graphics">
-                        </div>
-                        <div class="project-info">
-                            <h3>Beat Graphics</h3>
-                            <p>Custom video thumbnails for Beat Stars, Pillar Content, and YouTube. Designed to increase click-through rates.</p>
-                            <div class="project-tags">
-                                <span>Beat Stars</span>
-                                <span>Pillar Content</span>
-                                <span>YouTube</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://drive.google.com/drive/folders/11C47McVQAEuUkMi5OfCjXjkbtcr7ZgGo" target="_blank" rel="noopener" class="project-link">View Gallery</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">🤖</span> AI Content Creation</h3>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=600&h=400&fit=crop" alt="Elevate with AI">
-                        </div>
-                        <div class="project-info">
-                            <h3>Elevate with AI</h3>
-                            <p>AI-powered video edits using advanced AI video tools for enhanced visual storytelling.</p>
-                            <div class="project-tags">
-                                <span>AI Video</span>
-                                <span>Video Editing</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://drive.google.com/drive/folders/1airKRv-W3b5vf3dz3A9WQCNz2C8B67cR" target="_blank" rel="noopener" class="project-link">View Videos</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=400&fit=crop" alt="Kiwi Medical Surplus">
-                        </div>
-                        <div class="project-info">
-                            <h3>Kiwi Medical Surplus</h3>
-                            <p>AI-powered graphic designs and video edits for a medical supplies company.</p>
-                            <div class="project-tags">
-                                <span>AI Graphics</span>
-                                <span>AI Video</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://drive.google.com/drive/folders/1P43NOiqwPz1CM2vILSBStid6Vp96YXi4" target="_blank" rel="noopener" class="project-link">View Project</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&h=400&fit=crop" alt="Zenworx AI Videos">
-                        </div>
-                        <div class="project-info">
-                            <h3>Zenworx AI Videos</h3>
-                            <p>AI-generated video content for Zenworx using advanced AI video production tools.</p>
-                            <div class="project-tags">
-                                <span>AI Video</span>
-                                <span>Video Editing</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://drive.google.com/drive/folders/1Y_6om1yF4-OCV2Exv43O7snlTY_LXy7q" target="_blank" rel="noopener" class="project-link">View Videos</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">🎨</span> Vector & Graphic Design</h3>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&h=400&fit=crop" alt="Zapheads Vector Illustrations">
-                        </div>
-                        <div class="project-info">
-                            <h3>Zapheads Vector Illustrations</h3>
-                            <p>Character vector illustrations created in Adobe Illustrator for branding and marketing.</p>
-                            <div class="project-tags">
-                                <span>Illustrator</span>
-                                <span>Vector Art</span>
-                                <span>Character Design</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://drive.google.com/drive/folders/14G8T3qEc4B-FGxYbUnGB5u8BgiGm4P-H" target="_blank" rel="noopener" class="project-link">View Gallery</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">📱</span> Social Media & Branding</h3>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600&h=400&fit=crop" alt="Social Media">
-                        </div>
-                        <div class="project-info">
-                            <h3>Kiwi, Timmy & Zenworx - AI Social Media</h3>
-                            <p>AI-generated social media images and graphics for multiple brands.</p>
-                            <div class="project-tags">
-                                <span>AI Graphics</span>
-                                <span>Social Media</span>
-                                <span>Branding</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://drive.google.com/drive/folders/1HslQq6mKCsh3fSsCJDlu6p2RwGeUF408" target="_blank" rel="noopener" class="project-link">View Gallery</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1557683316-973673baf926?w=600&h=400&fit=crop" alt="Timmy AI Images">
-                        </div>
-                        <div class="project-info">
-                            <h3>Timmy AI Images</h3>
-                            <p>AI-generated images and graphics for Timmy brand marketing.</p>
-                            <div class="project-tags">
-                                <span>AI Images</span>
-                                <span>Branding</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://drive.google.com/drive/folders/1b_zKYKYuMY6-wdo4a4H4m4JqYGslkSNS" target="_blank" rel="noopener" class="project-link">View Gallery</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Zenworx">
-                        </div>
-                        <div class="project-info">
-                            <h3>Zenworx</h3>
-                            <p>Comprehensive visual content including images, graphics, and videos.</p>
-                            <div class="project-tags">
-                                <span>AI Images</span>
-                                <span>Graphics</span>
-                                <span>Videos</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://drive.google.com/drive/folders/10p4Plm5QJUJJL8y8nOxihQ5VlUkmpqof" target="_blank" rel="noopener" class="project-link">View Project</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-category">
-                <h3 class="category-title"><span class="category-icon">📧</span> Marketing & Funnels</h3>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Home Life Academy">
-                        </div>
-                        <div class="project-info">
-                            <h3>Home Life Academy</h3>
-                            <p>Marketing funnels, email campaigns, and digital assets for an education platform.</p>
-                            <div class="project-tags">
-                                <span>Email Marketing</span>
-                                <span>Funnel Building</span>
-                                <span>Canva</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
         </div>
     </section>
 
@@ -1260,9 +1084,9 @@
                     <ul>
                         <li><a href="#about">About</a></li>
                         <li><a href="#video-resume">Video Resume</a></li>
+                        <li><a href="#projects">Projects</a></li>
                         <li><a href="#experience">Experience</a></li>
                         <li><a href="#skills">Skills</a></li>
-                        <li><a href="#projects">Projects</a></li>
                         <li><a href="#education">Education</a></li>
                         <li><a href="#references">References</a></li>
                     </ul>
