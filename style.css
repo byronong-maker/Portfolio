@@ -274,3 +274,8 @@ body.ready .minimap{opacity:1}
 .mm-n.done{background:var(--c)}
 .mm-view{position:absolute;left:3px;right:3px;border:1px solid var(--accent);border-radius:4px;background:color-mix(in srgb,var(--accent) 10%,transparent);pointer-events:none}
 @media (max-width:900px){.minimap{display:none}}
+/* NDA tiles: 2 featured on top, 3 below */
+.tiles{grid-template-columns:repeat(6,1fr)}
+.tiles div{grid-column:span 2}
+.tiles div:nth-child(-n+2){grid-column:span 3}
+@media (max-width:760px){.tiles{grid-template-columns:1fr}.tiles div,.tiles div:nth-child(-n+2){grid-column:auto}}
