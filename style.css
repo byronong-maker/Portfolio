@@ -279,3 +279,6 @@ body.ready .minimap{opacity:1}
 .tiles div{grid-column:span 2}
 .tiles div:nth-child(-n+2){grid-column:span 3}
 @media (max-width:760px){.tiles{grid-template-columns:1fr}.tiles div,.tiles div:nth-child(-n+2){grid-column:auto}}
+.refs figure.feat{grid-column:1/-1;border-color:color-mix(in srgb,var(--ok) 45%,var(--line))}
+.refs figure.feat blockquote{font-size:1rem;color:var(--text)}
+.initials{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ok);color:#06210f;font-weight:700;font-size:.8rem;flex-shrink:0}
