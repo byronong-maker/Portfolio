@@ -200,6 +200,29 @@
     <span class="port out-port"></span>
   </article>
 
+  <article class="node node-run" data-node>
+    <span class="port in-port"></span>
+    <div class="node-head"><span class="ico">⚙</span><span class="mono">Run #005 · HR Hiring Follow-up Engine</span><span class="status">waiting</span></div>
+    <div class="node-body run">
+      <div class="run-main">
+        <p>An n8n workflow that checks every candidate stuck in the hiring pipeline each morning. It reminds the hiring team after 2 days, escalates if nothing moves, and when the candidate is the one who went quiet, AI drafts a follow-up email that only goes out after HR approves it in Slack. Every action lands in an audit log.</p>
+        <ol class="steps"><li class="t-trigger">Daily 9am</li><li class="t-action">Sheets pipeline</li><li class="t-action">Days waiting</li><li class="t-action">Route by rule</li><li class="t-action">Slack remind / escalate</li><li class="t-ai">Gemini draft</li><li class="t-action">Slack approval</li><li class="t-ok">Gmail + audit log</li></ol>
+        <div class="metrics"><div><b data-count="3">3</b><span>routing paths</span></div><div><b>1-click</b><span>HR approval before any email</span></div><div><b data-count="100" data-suf="%">100%</b><span>actions logged</span></div></div>
+        <details class="log"><summary class="mono">▸ show execution log</summary>
+<pre class="mono"><span class="g">✓</span> trigger      4 candidates waiting
+<span class="g">✓</span> calculate    days waiting: 1 · 3 · 4 · 6
+<span class="g">✓</span> slack        2 reminders posted to #hr-reminders
+<span class="g">✓</span> slack        1 escalation posted to #hr-escalations
+<span class="o">●</span> approval     AI follow-up draft waiting in #hr-approvals
+<span class="g">✓</span> gmail        approved email sent to candidate
+<span class="g">✓</span> audit        4 rows written to HR Log</pre></details>
+        <div class="tags"><span>n8n</span><span>Gemini API</span><span>Slack</span><span>Gmail</span><span>Google Sheets</span></div>
+      </div>
+      <div class="run-img"><img src="assets/work-hr-followup.png" alt="HR follow-up engine n8n workflow" loading="lazy"></div>
+    </div>
+    <span class="port out-port"></span>
+  </article>
+
   <!-- NDA -->
   <section class="node node-ai wide" data-node>
     <span class="port in-port"></span>
